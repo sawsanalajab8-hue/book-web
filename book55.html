@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — الجين الأناني</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+<button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/selfish-gene1.jpg" alt="غلاف الجين الأناني"></div>
+    <div class="slide fade"><img src="img/selfish-gene2.jpg" alt="الجينات والسلوك البشري"></div>
+    <div class="slide fade"><img src="img/selfish-gene3.jpg" alt="الطبعة العربية"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب الجين الأناني</h3>
+      <p class="lead">
+        كتاب **الجين الأناني** للكاتب *ريتشارد دوكنز* يشرح كيف تتحكم الجينات في سلوك الكائنات الحية،  
+        ويقدم رؤية جديدة لفهم التطور والوراثة، مبينًا أن الجينات تعمل كـ"وحدات أنانية" تهدف للبقاء والتكاثر،  
+        ويحلل كيف ينعكس ذلك على الإنسان والمجتمع.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/richard-dawkins.jpg" alt="ريتشارد دوكنز">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            **ريتشارد دوكنز** (1941 – ) عالم أحياء تطوري وباحث بريطاني، معروف بكتبه التي تشرح نظرية التطور  
+            بأسلوب مبسط، ويشتهر بمساهماته في نشر العلم وفهم الوراثة والسلوك الحيوي.
+          </p>
+          <p class="meta">1941 – · المملكة المتحدة · عالم أحياء تطوري</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“كتاب كلاسيكي لفهم كيفية تأثير الجينات على سلوك الكائنات الحية والإنسان.”</p>
+          <cite>— عالم أحياء</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يفتح آفاقًا جديدة للتفكير في الوراثة والتطور من منظور الجين الأناني.”</p>
+          <cite>— ناقد علمي</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/selfish-gene4.png" alt="الحمض النووي">
+        <img src="img/selfish-gene5.jpg" alt="التطور والوراثة">
+        <img src="img/selfish-gene6.jpg" alt="سلوك الكائنات الحية">
+        <img src="img/selfish-gene7.jpg" alt="الجينات البشرية">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "الجين الأناني" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب مدهش يوضح قوة الجينات وكيفية تأثيرها على سلوك الكائنات." </p>
+          <div class="review-meta">سلمى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"ريتشارد دوكنز يربط العلم بالسرد القصصي بطريقة رائعة." </p>
+          <div class="review-meta">علي · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — قاموس كامبريدج</title>
+
+  <!-- Cairo font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="فيسبوك"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="انستجرام"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/cambridge1.jpg" alt="غلاف قاموس كامبريدج"></div>
+    <div class="slide fade"><img src="img/cambridge-team.jpg" alt="فريق المحررين واللغويين"></div>
+    <div class="slide fade"><img src="img/english-library.jpg" alt="مكتبة إنجليزية"></div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <!-- عن الكتاب -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن "قاموس كامبريدج"</h3>
+      <p class="lead">
+        "قاموس كامبريدج" هو أحد أشهر المراجع للغة الإنجليزية الحديثة، أعده <strong>فريق من اللغويين والمحررين المتخصصين</strong>.  
+        يقدم المعاني الدقيقة للكلمات، أمثلة الاستخدام، النطق، والاشتقاقات، ويغطي الكلمات الأدبية والعلمية والتقنية بطريقة منظمة وسهلة الاستخدام.
+      </p>
+    </section>
+
+    <!-- عن المؤلف / الفريق -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/cambridge-team.jpg" alt="فريق المحررين واللغويين">
+        </div>
+        <div class="author-bio">
+          <h3>عن فريق إعداد القاموس</h3>
+          <p>
+            يتكون فريق قاموس كامبريدج من لغويين وخبراء في اللغة الإنجليزية، يعملون على توثيق الكلمات الجديدة،  
+            تقديم أمثلة عملية، وضمان دقة المعلومات اللغوية للمستخدمين، سواء كانوا طلابًا أو باحثين أو متعلمين للغة الإنجليزية.
+          </p>
+          <p class="meta">الجهة: Cambridge University Press · المجال: اللغة الإنجليزية والقواميس</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- محتوى القاموس -->
+    <section class="contents animate__animated animate__fadeInUp">
+      <h3>مميزات قاموس كامبريدج</h3>
+      <ul>
+        <li>توضيح معاني الكلمات الإنجليزية الحديثة والكلاسيكية.</li>
+        <li>أمثلة عملية للاستخدام في الجمل والنصوص.</li>
+        <li>توضيح النطق الصحيح للكلمات.</li>
+        <li>شمول الكلمات العلمية، الأدبية، والثقافية.</li>
+        <li>تنظيم مرتب يسهل البحث والاستخدام للطلاب والباحثين.</li>
+      </ul>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات مختارة</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“القاموس هو أداة لفهم اللغة، وتطبيقها بدقة في الحياة اليومية والأكاديمية.”</p>
+          <cite>— فريق Cambridge Dictionary</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“Cambridge Dictionary يساعد المستخدم على إتقان اللغة الإنجليزية بطريقة واضحة وعملية.”</p>
+          <cite>— مقدمة القاموس</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/cambridge2.jpg" alt="صفحة من القاموس">
+        <img src="img/english-library2.jpg" alt="مكتبة إنجليزية حديثة">
+        <img src="img/english-words.png" alt="كلمات إنجليزية حديثة">
+        <img src="img/students-english.jpg" alt="طلاب يدرسون اللغة الإنجليزية">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك الحصول على نسخة ورقية أو إلكترونية من القاموس عبر مكتبات Cambridge الرسمية أو المتاجر الإلكترونية.</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل نسخة PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء القاموس</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"قاموس ممتاز لتعلم اللغة الإنجليزية الحديثة والدقيقة."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"يسهل البحث ويغطي الكلمات الحديثة والقديمة بطريقة عملية." </p>
+          <div class="review-meta">محمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

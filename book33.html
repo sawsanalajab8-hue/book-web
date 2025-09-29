@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — ما الفلسفة؟</title>
+
+  <!-- Cairo font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/philosophy_dg1.jpg" alt="غلاف 1"></div>
+    <div class="slide fade"><img src="img/philosophy_dg2.jpg" alt="غلاف 2"></div>
+    <div class="slide fade"><img src="img/philosophy_dg3.jpg" alt="غلاف 3"></div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <!-- عن الكتاب -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن كتاب ما الفلسفة؟</h3>
+      <p class="lead">
+        كتاب <strong>ما الفلسفة؟</strong> من تأليف <strong>جيل دولوز وفليكس غاتاري</strong> يناقش طبيعة الفلسفة كإبداع فكري مستقل عن العلم والأدب.  
+        الكتاب يوضح كيف تُنتج الفلسفة أفكاراً جديدة من خلال <strong>المفاهيم</strong> وليس عبر التحليل أو السرد التقليدي، ويعتبر مدخلاً لفهم فلسفة الإنتاج الفكري والإبداعي.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/g_d.jpg" alt="جيل دولوز وفليكس غاتاري">
+        </div>
+        <div class="author-bio">
+          <h3>عن جيل دولوز وفليكس غاتاري</h3>
+          <p>
+            جيل دولوز (1925–1995) وفليكس غاتاري (1930–1992) فيلسوفان فرنسيان شهيران، تعاونا في عدة أعمال فلسفية ثورية.  
+            ركزوا على إنتاج المفاهيم الجديدة وفهم الفلسفة كإبداع مستمر، بعيداً عن التقليد الأكاديمي الجامد.
+          </p>
+          <p class="meta">جيل دولوز: 1925–1995 · فليكس غاتاري: 1930–1992 · الجنسية: فرنسيان</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات مميزة</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“الفلسفة هي إنتاج مفاهيم جديدة.”</p>
+          <cite>— دولوز وغاتاري</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“المفاهيم ليست مجرد أدوات، بل كيانات حية تفكر.”</p>
+          <cite>— دولوز وغاتاري</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“الفلسفة تبدأ عندما نتوقف عن التفكير المسبق ونسعى للإبداع.”</p>
+          <cite>— دولوز وغاتاري</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/philosophy_dg4.jpg" alt="صور فلسفية">
+        <img src="img/philosophy_dg5.jpg" alt="كتب الفلسفة">
+        <img src="img/philosophy_dg6.jpg" alt="لوحات فلسفية">
+        <img src="img/philosophy_dg7.jpg" alt="مخطوطات قديمة">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من كتاب ما الفلسفة؟ أو شراء نسخة مطبوعة من المكتبات التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب رائع يكشف طبيعة الفلسفة كإبداع فكري مستمر."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"أسلوبه فلسفي ومعقد قليلاً لكنه غني بالمفاهيم الجديدة."</p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

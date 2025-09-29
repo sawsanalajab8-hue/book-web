@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — لا تهتم بصغائر الأمور</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/dont-sweat1.jpg" alt="غلاف لا تهتم بصغائر الأمور"></div>
+    <div class="slide fade"><img src="img/dont-sweat2.jpg" alt="نصائح حياتية"></div>
+    <div class="slide fade"><img src="img/dont-sweat3.jpg" alt="ريتشارد كارلسون"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب لا تهتم بصغائر الأمور</h3>
+      <p class="lead">
+        كتاب <strong>لا تهتم بصغائر الأمور</strong> للكاتب <em>ريتشارد كارلسون</em> من أشهر كتب التنمية الذاتية.  
+        يقدّم مجموعة من النصائح البسيطة والعملية للتعامل مع ضغوط الحياة اليومية بسلام وهدوء.  
+        يذكّرنا الكتاب أن معظم الأمور التي تثير قلقنا صغيرة وغير مهمة، وأن التركيز على الحاضر والتفكير بإيجابية هو سر السعادة.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/richard-carlson.jpg" alt="ريتشارد كارلسون">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>ريتشارد كارلسون</strong> (1961–2006) كاتب أمريكي في مجال التنمية الذاتية،  
+            اشتهر بكتبه التي تبسط أساليب التعامل مع القلق والتوتر.  
+            أبرز مؤلفاته "لا تهتم بصغائر الأمور" الذي بيع منه ملايين النسخ حول العالم وترجم إلى لغات عديدة.
+          </p>
+          <p class="meta">1961–2006 · الولايات المتحدة · كاتب ومحاضر</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“كتاب يعلّمك أن الحياة أبسط بكثير مما نتصور إذا تجاهلنا التفاصيل الصغيرة.”</p>
+          <cite>— قارئ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“من أجمل كتب الهدوء النفسي والصفاء الذهني.”</p>
+          <cite>— مدرب تنمية بشرية</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/dont-sweat4.jpg" alt="راحة البال">
+        <img src="img/dont-sweat5.jpg" alt="التوازن النفسي">
+        <img src="img/dont-sweat6.jpg" alt="التفكير الإيجابي">
+        <img src="img/dont-sweat7.jpg" alt="بساطة الحياة">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "لا تهتم بصغائر الأمور" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب بسيط لكن مؤثر جداً في تحسين طريقة التفكير والتعامل مع الحياة."</p>
+          <div class="review-meta">مها · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"غير حياتي وساعدني أعيش بهدوء بعيداً عن التوتر." </p>
+          <div class="review-meta">سامي · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

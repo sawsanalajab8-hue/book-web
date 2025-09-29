@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 كتابك بين إيديك - إنشاء حساب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="img/logo.jpg" alt="شعار الموقع" class="logo">
+      <div class="site-title">
+        <h1>📚 كتابك بين إيديك</h1>
+        <p>منصتك التعليمية المفضلة</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- صندوق الاشتراك -->
+  <main class="main-content">
+    <div class="signup-container" role="region" aria-labelledby="signupTitle">
+      <h2 id="signupTitle" class="signup-title">إنشاء حساب جديد</h2>
+
+      <!-- عند الإرسال ينتقل إلى login.html -->
+      <form class="signup-form" action="login.html" method="get" novalidate>
+        
+        <div class="form-group">
+          <label for="username">اسم المستخدم</label>
+          <input type="text" id="username" name="username" placeholder="أدخل اسم المستخدم" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" name="password" placeholder="أدخل كلمة المرور" required>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm-password">تأكيد كلمة المرور</label>
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="أعد إدخال كلمة المرور" required>
+        </div>
+
+        <button type="submit" class="signup-btn">إنشاء الحساب</button>
+
+        <div class="login-link">
+          <p>هل لديك حساب بالفعل؟ <a href="signup.html">سجّل الدخول</a></p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>
+

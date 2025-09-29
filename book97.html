@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — تاريخ الفن عبر العصور</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/art-history1.jpg" alt="غلاف تاريخ الفن عبر العصور"></div>
+    <div class="slide fade"><img src="img/art-history2.jpg" alt="صفحات الكتاب"></div>
+    <div class="slide fade"><img src="img/art-history3.jpg" alt="أعمال فنية عبر العصور"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب تاريخ الفن عبر العصور</h3>
+      <p class="lead">
+        كتاب <strong>تاريخ الفن عبر العصور</strong> للمؤلف <em>إرنست غومبريتش</em> يُعد مرجعاً أساسياً لدراسة الفن عبر مختلف العصور والحضارات.  
+        يغطي الكتاب الفن القديم والوسيط والحديث، مع تسليط الضوء على المدارس الفنية وأبرز الفنانين وتحليل الأعمال الفنية بطريقة منهجية وعلمية.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/ernst-gombrich.jpg" alt="إرنست غومبريتش">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>إرنست غومبريتش</strong> (1909–2001) مؤرخ فن نمساوي بريطاني،  
+            يعد أحد أبرز علماء الفن في القرن العشرين.  
+            له العديد من المؤلفات الرائدة في مجال تاريخ الفن، ومن أشهر أعماله <em>تاريخ الفن عبر العصور</em> الذي أصبح مرجعاً تعليمياً أساسياً.
+          </p>
+          <p class="meta">1909–2001 · النمسا / المملكة المتحدة · مؤرخ فن</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“مرجع شامل لتاريخ الفن، من العصور القديمة حتى الفن الحديث، ويقدم تحليلاً علمياً للأعمال الفنية.”</p>
+          <cite>— خبراء الفن</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يساعد القارئ على فهم تطور الفن، المدارس الفنية المختلفة، وتأثير الفنانين على الثقافة الإنسانية.”</p>
+          <cite>— طلبة الفن والمهتمون بالفنون</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/art-history4.jpg" alt="لوحات فنية قديمة">
+        <img src="img/art-history5.jpg" alt="فن عصر النهضة">
+        <img src="img/art-history6.jpg" alt="فن حديث ومعاصر">
+        <img src="img/art-history7.jpg" alt="أعمال فنية مشهورة">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "تاريخ الفن عبر العصور" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"مرجع قيم لفهم تطور الفن وأساليبه عبر التاريخ." </p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"غومبريتش قدّم شرحاً سلساً ومرجعاً أساسياً لكل طالب فن." </p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

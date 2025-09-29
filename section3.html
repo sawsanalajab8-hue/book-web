@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك - المكتبة</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- LAYOUT: SIDEBAR + MAIN -->
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li class="divider">أقسام المكتبة</li>
+          <li><a href="section1.html"> قسم الأدب والروايات</a></li>
+          <li><a href="section2.html"> قسم الشعر والدواوين</a></li>
+          <li><a href="section3.html"> قسم الفكر والفلسفة</a></li>
+          <li><a href="section4.html">قسم التاريخ والجغرافيا</a></li>
+          <li><a href="section5.html">قسم العلوم والتقنية</a></li>
+          <li><a href="section6.html">قسم التنمية البشرية وتطوير الذات</a></li>
+          <li><a href="section7.html">قسم الديانات والثقافة الاسلامية</a></li>
+          <li><a href="section8.html">قسم كتب الاطفال واليافعين</a></li>
+          <li><a href="section9.html">قسم الفنون والسنما والموسقى</a></li>
+          <li><a href="section10.html">قسم اللغات والقواميس</a></li>
+        </ul>
+      </nav>
+    </aside>
+      <!-- SECTIONS -->
+    <main>
+<section class="book-section" id="section-1">
+  <h2>قسم الفكر والفلسفة</h2>
+  <div class="cards-grid">
+    
+    <!-- كرت 1 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book25.jpeg" alt="غلاف الكتاب">
+          <h3>هكذا تكلم زرادشت </h3>
+          <p class="author">المؤلف: فريدريك نيتشه</p>
+        </div>
+        <div class="card-back">
+          <h3>هكذا تكلم زرادشت </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : عمل فلسفي أدبي يعرض فيه نيتشه فلسفته عن الإنسان الأعلى (السوبرمان) ونقده للأديان والأخلاق التقليدية. الكتاب مليء بالأمثال والرموز، ويعتبر من أعظم مؤلفات القرن التاسع عشر تأثيراً.</p>
+          <p>السعر: 25 $</p>
+          <button onclick="window.location.href='book25.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار التنوير • سنوات الإصدار:1883 – 1885</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 2 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book26.jpeg" alt="غلاف الكتاب">
+          <h3>الجمهورية </h3>
+          <p class="author">المؤلف:أفلاطون</p>
+        </div>
+        <div class="card-back">
+          <h3>الجمهورية </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : من أهم كتب الفلسفة السياسية. يطرح فيه أفلاطون فكرة المدينة الفاضلة والحاكم الفيلسوف، ويناقش العدالة، التربية، والفن. يعتبر مرجعاً أساسياً في الفكر السياسي والفلسفة الغربية.</p>
+          <p>السعر: 20 $</p>
+          <button onclick="window.location.href='book26.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر:  دار الأندلس  • سنة:  قبل الميلاد  </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 3 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book27.jpeg" alt="غلاف الكتاب">
+          <h3>نقد العقل المحض</h3>
+          <p class="author">المؤلف: إيمانويل كانط</p>
+        </div>
+        <div class="card-back">
+          <h3>نقد العقل المحض</h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : عمل ضخم ومعقد، يؤسس لفلسفة جديدة عن حدود العقل البشري. يناقش فيه كانط طبيعة المعرفة، العلاقة بين التجربة والعقل، ويميز بين "الظواهر" و"الشيء في ذاته".</p>
+          <p>السعر: 30 $</p>
+          <button onclick="window.location.href='book27.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر:  المركز القومي للترجمة • سنة: 1781 </p>
+        </div>
+      </div>
+    </article>
+    <!-- كرت 4 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book28.jpeg" alt="غلاف الكتاب">
+          <h3>العقد الاجتماعي </h3>
+          <p class="author">المؤلف: جان جاك روسو</p>
+        </div>
+        <div class="card-back">
+          <h3>العقد الاجتماعي </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : من أبرز كتب التنوير الفرنسي. يناقش فيه روسو فكرة الحرية والسيادة الشعبية، ويطرح نظريته الشهيرة: "الإنسان وُلد حراً، لكنه في كل مكان مكبل بالأغلال".</p>
+          <p>السعر: 15 $</p>
+          <button onclick="window.location.href='book28.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: المنظمة العربية للترجمة • سنة: 1762 </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 5 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book29.jpeg" alt="غلاف الكتاب">
+          <h3>تأملات </h3>
+          <p class="author">المؤلف: ماركوس أوريليوس</p>
+        </div>
+        <div class="card-back">
+          <h3>تأملات</h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : مجموعة خواطر فلسفية كتبها الإمبراطور الروماني ماركوس أوريليوس عن الحياة، الفضيلة، والتحمل. يمثل أحد أعمدة الفلسفة الرواقية، ويقدم دروساً في الحكمة العملية.</p>
+          <p>السعر: 12 $</p>
+          <button onclick="window.location.href='book29.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار المدى  • سنة: القرن الثاني الميلادي</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 6 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book30.jpeg" alt="غلاف الكتاب">
+          <h3>الوجود والعدم </h3>
+          <p class="author">المؤلف: جان بول سارتر</p>
+        </div>
+        <div class="card-back">
+          <h3>الوجود والعدم </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : عمل أساسي في الفلسفة الوجودية. يناقش فيه سارتر الحرية، المسؤولية، الوعي، والقلق الوجودي. يوضح فكرة أن "الإنسان محكوم عليه بالحرية".</p>
+          <p>السعر: 25 $</p>
+          <button onclick="window.location.href='book30.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار الفارابي  • سنة: 1943  </p>
+        </div>
+      </div>
+    </article>
+    <!-- كرت 7 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book31.jpeg" alt="غلاف الكتاب">
+          <h3>العقل والإيمان </h3>
+          <p class="author">المؤلف: توماس الاكويني</p>
+        </div>
+        <div class="card-back">
+          <h3>العقل والإيمان </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : كتاب يوازن فيه الغزالي بين العقل والنقل، ويبين حدود التفكير الفلسفي مقابل الوحي. يمثل نموذجاً للفكر الإسلامي الوسطي بين العقلانية والتصوف.</p>
+          <p>السعر: 8 $</p>
+          <button onclick="window.location.href='book31.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار المعرفة أو دار المنهاج (حسب الطبعة) • سنة النشر: الطبعات كثيرة ومتعددة  </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 8 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book32.jpeg" alt="غلاف الكتاب">
+          <h3>قصة الفلسفة  </h3>
+          <p class="author">المؤلف: ول ديورانت</p>
+        </div>
+        <div class="card-back">
+          <h3>قصة الفلسفة  </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : عرض شامل ومبسط لتاريخ الفلسفة من الفلاسفة الإغريق حتى الفلسفة الحديثة. أسلوبه السلس يجمع بين العمق والسرد القصصي، مما جعله مرجعاً شعبياً واسع الانتشار.</p>
+          <p>السعر: 10 $</p>
+          <button onclick="window.location.href='book32.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر:الهيئة المصرية العامة للكتاب / مكتبة الأسرة • سنة: 1926 </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 9 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book33.jpeg" alt="غلاف الكتاب">
+          <h3>ما الفلسفة؟</h3>
+          <p class="author">المؤلف: جيل دولوز وفليكس غاتاري</p>
+        </div>
+        <div class="card-back">
+          <h3>ما الفلسفة؟</h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : كتاب معاصر يطرح سؤال "ما هي الفلسفة؟" بطريقة جديدة، حيث يوضح أن الفلسفة هي إبداع مفاهيم وليست مجرد تأمل نظري. عمل عميق يناسب القراء المتقدمين.</p>
+          <p>السعر: 18  $</p>
+          <button onclick="window.location.href='book33.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار التنوير / المركز الثقافي العربي • سنة: 1991 </p>
+        </div>
+      </div>
+    </article>
+    <!-- كرت 10 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book34.jpg" alt="غلاف الكتاب">
+          <h3>The History of Philosophy</h3>
+          <p class="author">المؤلف: سفيرغليـنغ</p>
+        </div>
+        <div class="card-back">
+          <h3>The History of Philosophy</h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>هذا الكتاب يقدم استعراضًا شاملاً وواضحًا للفلسفة عبر العصور، يبدأ من الفلسفات القديمة في الهند والصين، ثم إلى الفلسفة الغربية من سقراط وأفلاطون.</p>
+          <p>السعر: 35   $</p>
+          <button onclick="window.location.href='book34.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: Penguin Random House   • سنة النشر: 2019 </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 11 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book35.jpeg" alt="غلاف الكتاب">
+          <h3>في معنى أن تكون إنساناً </h3>
+          <p class="author">المؤلف: إريك فروم</p>
+        </div>
+        <div class="card-back">
+          <h3>في معنى أن تكون إنساناً </h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : كتاب نفسي فلسفي يبحث في ماهية الإنسان، حاجاته الأساسية، ومشكلات الاغتراب في العصر الحديث. يجمع بين علم النفس الإنساني والفكر الاجتماعي.</p>
+          <p>السعر: 14 $</p>
+          <button onclick="window.location.href='book35.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار الحوار أو المؤسسة العربية للدراسات والنشر (حسب الترجمة والطبعة) • سنة: 1955</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- كرت 12 -->
+    <article class="card animate__animated animate__fadeInUp">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="img/book36.jpeg" alt="غلاف الكتاب">
+          <h3>فلسفتنا</h3>
+          <p class="author">المؤلف: محمد باقر الصدر</p>
+        </div>
+        <div class="card-back">
+          <h3>فلسفتنا</h3>
+          <h4>تفاصيل الكتاب</h4>
+          <p>وصف : كتاب مهم في الفكر الإسلامي الحديث، يعرض فيه الصدر مقارنة بين الفلسفات الوضعية (المادية والوجودية) والفلسفة الإسلامية. يوضح فيه أسس المعرفة والأخلاق من منظور إسلامي عقلاني.</p>
+          <p>السعر: 15  $</p>
+          <button onclick="window.location.href='book36.html'" class="btn">معلومات أكثر</button>
+          <p class="small">الناشر: دار التعارف للمطبوعات – بيروت (من أشهر الطبعات) • سنة: 1959</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="fasbook.html"><img src="img/facebook.png" alt="فيسبوك" class="facebook"></a>
+        <a href="instagram.html"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+    </main>
+  </div>
+</body>
+</html>
+
+

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — السينما العربية المعاصرة</title>
+
+  <!-- Cairo font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="فيسبوك"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="انستجرام"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/cinema1.png" alt="غلاف كتاب السينما العربية المعاصرة"></div>
+    <div class="slide fade"><img src="img/cinema2.jpg" alt="مشهد سينمائي"></div>
+    <div class="slide fade"><img src="img/cinema3.jpg" alt="مهرجان سينما عربي"></div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <!-- عن الكتاب -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن كتاب السينما العربية المعاصرة</h3>
+      <p class="lead">
+        "السينما العربية المعاصرة" من أبرز كتب الناقد السينمائي المصري **سمير فريد**،  
+        يتناول فيه تطور السينما العربية من حيث الاتجاهات الفنية، المدارس النقدية،  
+        علاقتها بالواقع السياسي والاجتماعي، وأثرها على الثقافة العربية.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/samirfarid.jpg" alt="الكاتب سمير فريد">
+        </div>
+        <div class="author-bio">
+          <h3>عن سمير فريد</h3>
+          <p>
+            سمير فريد (1943 – 2017) ناقد سينمائي مصري بارز.  
+            شغل منصب رئيس مهرجان القاهرة السينمائي الدولي عام 2014،  
+            وله العديد من المؤلفات في النقد السينمائي مثل: "أفلام ضد الرقابة"، "تاريخ السينما في العالم"،  
+            و"السينما العربية المعاصرة".
+          </p>
+          <p class="meta">الميلاد: 1 يناير 1943 · الوفاة: 4 أبريل 2017 · الجنسية: مصري</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات من الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“السينما العربية مرآة للمجتمع العربي بكل ما فيه من تناقضات وآمال.”</p>
+          <cite>— سمير فريد</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“لا يمكن فصل تطور السينما عن تطور المجتمع والحرية الفكرية.”</p>
+          <cite>— السينما العربية المعاصرة</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“السينما لغة عالمية، لكنها تحمل خصوصية كل شعب وثقافته.”</p>
+          <cite>— سمير فريد</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/cinema4.jpg" alt="لقطة من فيلم عربي">
+        <img src="img/cinema5.jpg" alt="مخرج وممثل">
+        <img src="img/cinema6.png" alt="مهرجان دولي">
+        <img src="img/cinema7.jpg" alt="قاعة عرض سينمائي">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة رقمية (إن توفرت) أو شراء نسخة مطبوعة عبر الروابط التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب غني بالتحليل النقدي ورؤية شاملة لتاريخ السينما العربية."</p>
+          <div class="review-meta">منى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"سمير فريد من أعمدة النقد السينمائي العربي، والكتاب دليل على ذلك."</p>
+          <div class="review-meta">كريم · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — عناقيد الغضب</title>
+
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS الصفحة -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- ======================
+       NAVBAR
+  ====================== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="Facebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="Instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- ======================
+       SLIDER
+  ====================== -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/grape1.jpg" alt="غلاف 1"></div>
+    <div class="slide fade"><img src="img/grape2.jpg" alt="غلاف 2"></div>
+    <div class="slide fade"><img src="img/grape3.jpg" alt="غلاف 3"></div>
+  </section>
+
+  <!-- ======================
+       MAIN CONTENT
+  ====================== -->
+  <main class="container">
+
+    <!-- نبذة عن الرواية -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن رواية عناقيد الغضب</h3>
+      <p class="lead">
+        "عناقيد الغضب" (The Grapes of Wrath – 1939) من أهم أعمال جون ستاينبك الحائزة على جائزة بوليتزر.  
+        تدور حول عائلة "جواد" التي تهجر أوكلاهوما خلال فترة الكساد الكبير بحثًا عن حياة أفضل في كاليفورنيا، حيث تصطدم بواقع من الظلم والفقر والمعاناة الإنسانية.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/grape-author.jpg" alt="جون شتاينبك">
+        </div>
+        <div class="author-bio">
+          <h3>عن جون شتاينبك</h3>
+          <p>جون شتاينبك (1902–1968) كاتب أمريكي بارز، حصل على جائزة نوبل في الأدب عام 1962. اشتهر بأعماله التي تناولت هموم الطبقات الفقيرة ومعاناتهم، ومن أبرزها "عناقيد الغضب"، "فئران ورجال"، و"شرق عدن".</p>
+          <p class="meta">جائزة نوبل: 1962 · الجنسية: أمريكي</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات مميزة</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“عندما تتجمع معاناة البشر تصبح قوة لا تُقهر.”</p>
+          <cite>— عناقيد الغضب</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“الغضب يمكن أن يوحّد الجياع والمحرومين.”</p>
+          <cite>— جون ستاينبك</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“الكرامة آخر ما يملكه الفقير.”</p>
+          <cite>— عناقيد الغضب</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/grape4.jpg" alt="الهجرة">
+        <img src="img/grape5.jpg" alt="أوكلاهوما">
+        <img src="img/grape6.jpg" alt="شاحنات الرحيل">
+        <img src="img/grape7.jpg" alt="جون ستاينبك">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة مجانية (إن كانت متاحة) أو شراء نسخة مطبوعة عبر الروابط التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"رواية إنسانية عميقة تكشف الظلم الاجتماعي وتحث على التضامن."</p>
+          <div class="review-meta">سارة · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"ستاينبك نجح في تصوير معاناة الفقراء بشكل مؤثر جداً."</p>
+          <div class="review-meta">يوسف · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================
+       FOOTER
+  ====================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

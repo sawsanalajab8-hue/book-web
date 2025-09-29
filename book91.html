@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — الأمير الصغير</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/little-prince1.jpg" alt="غلاف الأمير الصغير"></div>
+    <div class="slide fade"><img src="img/little-prince2.jpg" alt="مشاهد من الرواية"></div>
+    <div class="slide fade"><img src="img/little-prince3.jpg" alt="النسخة الورقية"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب الأمير الصغير</h3>
+      <p class="lead">
+        كتاب <strong>الأمير الصغير</strong> للمؤلف <em>أنطوان دو سانت إكزوبيري</em>،  
+        رواية فلسفية للأطفال والكبار على حد سواء، تحكي قصة الأمير الذي يسافر بين الكواكب ويلتقي شخصيات مختلفة،  
+        ليقدّم دروساً عن الصداقة، الحب، المسؤولية، وأهمية رؤية الأشياء بعين القلب.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/antoine-de-saint-exupery.jpg" alt="أنطوان دو سانت إكزوبيري">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>أنطوان دو سانت إكزوبيري</strong> (1900–1944م) كاتب فرنسي وطَيّار،  
+            معروف بأعماله الأدبية التي تجمع بين الفلسفة والخيال، ومن أشهرها <em>الأمير الصغير</em> و<em>ليلة الطيران</em>.  
+            أسلوبه يتميز بالبساطة والعمق في الوقت نفسه، ليصل إلى قلوب الصغار والكبار.
+          </p>
+          <p class="meta">1900–1944م · فرنسا · كاتب وطَيّار</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“رواية تجمع بين الفلسفة والخيال، وتقدم دروساً حياتية عن الحب والصداقة.”</p>
+          <cite>— نقاد الأدب</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“رسائل بسيطة وعميقة تصل إلى الأطفال والكبار على حد سواء.”</p>
+          <cite>— قراء ومفكرون</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/little-prince4.jpg" alt="مشاهد من الكتاب">
+        <img src="img/little-prince5.jpg" alt="رسومات الأمير الصغير">
+        <img src="img/little-prince6.jpg" alt="النسخة الورقية">
+        <img src="img/little-prince7.jpg" alt="رسومات وألوان الكتاب">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "الأمير الصغير" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"قصة فلسفية رائعة تعلم القيم الإنسانية بطريقة ممتعة." </p>
+          <div class="review-meta">سارة · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"الرسائل البسيطة والعميقة تصل إلى القلوب بسرعة." </p>
+          <div class="review-meta">محمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

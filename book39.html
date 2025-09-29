@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — الكامل في التاريخ</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/kamel1.jpg" alt="غلاف الكامل في التاريخ"></div>
+    <div class="slide fade"><img src="img/kamel2.jpg" alt="مخطوطة تاريخية"></div>
+    <div class="slide fade"><img src="img/kamel3.jpg" alt="طبعة حديثة"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب الكامل في التاريخ</h3>
+      <p class="lead">
+        <strong>الكامل في التاريخ</strong> موسوعة تاريخية ضخمة ألّفها المؤرخ <strong>عز الدين ابن الأثير الجزري</strong> (ت.630هـ).  
+        يُعتبر من أوسع كتب التاريخ الإسلامي حيث يبدأ بأحداث بدء الخليقة مرورًا بتاريخ الأمم السابقة،  
+        ثم يعرض التاريخ الإسلامي من عصر النبي ﷺ وحتى عام 628هـ.  
+        يتميز الكتاب بدقة السرد وعمق التحليل.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/ibnathir.jpg" alt="ابن الأثير">
+        </div>
+        <div class="author-bio">
+          <h3>عن ابن الأثير</h3>
+          <p>
+            <strong>عز الدين ابن الأثير الجزري</strong> (1160–1233م) مؤرخ وأديب مسلم من أشهر مؤرخي العالم الإسلامي.  
+            عاش في الموصل وكتب مؤلفات عدة، من أهمها <em>الكامل في التاريخ</em> و<em>أسد الغابة في معرفة الصحابة</em>.  
+            عُرف بدقة النقل وعمق التحليل وربط الأحداث ببعضها.
+          </p>
+          <p class="meta">555هـ – 630هـ · الموصل · مؤرخ وأديب</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“الكامل في التاريخ من أعظم وأشمل المراجع التاريخية الإسلامية.”</p>
+          <cite>— باحث في التاريخ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يمثل مرجعاً لا غنى عنه لدراسة التاريخ الإسلامي والإنساني.”</p>
+          <cite>— قول مأثور</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/kamel4.jpg" alt="مخطوط نادر">
+        <img src="img/kamel5.jpg" alt="طبعة قديمة">
+        <img src="img/kamel6.jpg" alt="رفوف مكتبة">
+        <img src="img/kamel7.jpg" alt="غلاف حديث">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من كتاب "الكامل في التاريخ" أو شراء نسخة ورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"مرجع لا غنى عنه لكل باحث في التاريخ الإسلامي والعالمي."</p>
+          <div class="review-meta">يوسف · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"أسلوب ابن الأثير سلس، والكتاب موسوعة متكاملة."</p>
+          <div class="review-meta">سارة · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

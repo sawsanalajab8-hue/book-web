@@ -1,0 +1,241 @@
+/* ===========================
+   RESET & BASE
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(135deg, #74e2fd, #c7f4f5);
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.site-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.site-title h1 {
+  font-size: 1.5rem;
+  color: #1a237e;
+}
+
+.site-title p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===========================
+   MAIN LOGIN CONTAINER
+=========================== */
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.login-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-5px);
+}
+
+.login-title {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #1a237e;
+}
+
+/* ===========================
+   FORM
+=========================== */
+.login-form .form-group {
+  margin-bottom: 20px;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+/* ===========================
+   FORM OPTIONS
+=========================== */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+}
+
+.form-options .remember input {
+  margin-left: 5px;
+}
+
+.form-options .forgot {
+  color: #1976d2;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.form-options .forgot:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   LOGIN BUTTON
+=========================== */
+.login-btn {
+  width: 100%;
+  background: #3949ab;
+  color: #fff;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #1a237e;
+}
+
+/* ===========================
+   SOCIAL LOGIN
+=========================== */
+.social-login {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.social-login .or-text {
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-buttons button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #fff;
+}
+
+.google-btn {
+  background: #db4437;
+}
+
+.google-btn:hover {
+  background: #c1351d;
+}
+
+.facebook-btn {
+  background: #4267b2;
+}
+
+.facebook-btn:hover {
+  background: #1a237e;
+}
+
+/* ===========================
+   SIGNUP LINK
+=========================== */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+.signup-link a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 25px 20px;
+  }
+
+  .site-title h1 {
+    font-size: 1.3rem;
+  }
+
+  .login-title {
+    font-size: 1.3rem;
+  }
+}

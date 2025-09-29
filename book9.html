@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — الجريمة والعقاب</title>
+
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS الصفحة -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- ======================
+       NAVBAR
+  ====================== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="Facebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="Instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- ======================
+       SLIDER
+  ====================== -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/cap1.jpg" alt="غلاف 1"></div>
+    <div class="slide fade"><img src="img/cap2.jpg" alt="غلاف 2"></div>
+    <div class="slide fade"><img src="img/cap3.jpg" alt="غلاف 3"></div>
+  </section>
+
+  <!-- ======================
+       MAIN CONTENT
+  ====================== -->
+  <main class="container">
+
+    <!-- نبذة عن الرواية -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن رواية الجريمة والعقاب</h3>
+      <p class="lead">
+        "الجريمة والعقاب" (1866) رواية كلاسيكية للروائي الروسي فيودور دوستويفسكي.  
+        تتناول الرواية قصة "روديون راسكولنيكوف"، طالب فقير يرتكب جريمة قتل ويغوص في صراع نفسي عميق حول الضمير، العدالة، العقاب والخلاص.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/dostoevsky.jpg" alt="فيودور دوستويفسكي">
+        </div>
+        <div class="author-bio">
+          <h3>عن فيودور دوستويفسكي</h3>
+          <p>فيودور دوستويفسكي (1821–1881) كاتب روسي مشهور برواياته النفسية والفلسفية العميقة.  
+          من أبرز أعماله: "الجريمة والعقاب"، "الأخوة كارامازوف"، و"الأبله". ترك إرثاً كبيراً في الأدب العالمي.</p>
+          <p class="meta">الولادة: 1821 · الوفاة: 1881 · الجنسية: روسي</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات مميزة</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“إن القلوب البشرية مليئة بالتناقضات، والجريمة تتكشف من داخل النفس.”</p>
+          <cite>— فيودور دوستويفسكي</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“العقاب يبدأ من الداخل قبل أن يأتي من الخارج.”</p>
+          <cite>— الجريمة والعقاب</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“البشر مسؤولون عن أفعالهم، والضمير يحكم قبل القانون.”</p>
+          <cite>— فيودور دوستويفسكي</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/cap4.jpg" alt="راسكولنيكوف">
+        <img src="img/cap5.jpg" alt="سانيا">
+        <img src="img/cap6.jpg" alt="سانت بطرسبرغ">
+        <img src="img/cap7.jpg" alt="مشاهد الرواية">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة مجانية (إن كانت متاحة) أو شراء نسخة مطبوعة عبر الروابط التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"رواية نفسية رائعة تأخذك داخل أعماق النفس البشرية."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"دوستويفسكي عبقري في تصوير الصراع الداخلي للإنسان."</p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================
+       FOOTER
+  ====================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

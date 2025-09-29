@@ -1,0 +1,170 @@
+/* ===========================
+   RESET & BASE
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(135deg, #c7f4f5, #74e2fd);
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.site-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.site-title h1 {
+  font-size: 1.5rem;
+  color: #1a237e;
+}
+
+.site-title p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===========================
+   MAIN SIGNUP CONTAINER
+=========================== */
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.signup-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.signup-container:hover {
+  transform: translateY(-5px);
+}
+
+.signup-title {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #1a237e;
+}
+
+/* ===========================
+   FORM
+=========================== */
+.signup-form .form-group {
+  margin-bottom: 20px;
+}
+
+.signup-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+
+.signup-form input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+/* ===========================
+   SIGNUP BUTTON
+=========================== */
+.signup-btn {
+  width: 100%;
+  background: #3949ab;
+  color: #fff;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.signup-btn:hover {
+  background: #1a237e;
+}
+
+/* ===========================
+   LOGIN LINK
+=========================== */
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+.login-link a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 25px 20px;
+  }
+
+  .site-title h1 {
+    font-size: 1.3rem;
+  }
+
+  .signup-title {
+    font-size: 1.3rem;
+  }
+}

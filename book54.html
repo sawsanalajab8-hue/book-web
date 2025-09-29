@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — نظرية كل شيء</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+<button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/theory1.jpg" alt="غلاف نظرية كل شيء"></div>
+    <div class="slide fade"><img src="img/theory2.jpg" alt="الكون والنظرية العلمية"></div>
+    <div class="slide fade"><img src="img/theory3.jpg" alt="الطبعة العربية"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب نظرية كل شيء</h3>
+      <p class="lead">
+        كتاب **نظرية كل شيء** للكاتب *ستيفن هوكينغ* يقدم لمحة مبسطة عن أهم الأفكار والاكتشافات العلمية التي تتناول الكون، الثقوب السوداء، الزمكان والنظرية النسبية.  
+        الكتاب يوضح للقراء كيف يمكن للفيزياء تفسير الكون من بدايته وحتى نهايته، بأسلوب شيق ومبسّط.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/stephen-hawking.jpg" alt="ستيفن هوكينغ">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            **ستيفن هوكينغ** (1942–2018) عالم فيزياء نظرية بريطاني، مختص في علم الكونيات، الثقوب السوداء والنظرية النسبية،  
+            ساهم في تبسيط العلم للجمهور من خلال كتبه ومحاضراته التلفزيونية، ويعتبر من أشهر العلماء في الفيزياء الحديثة.
+          </p>
+          <p class="meta">1942–2018 · المملكة المتحدة · عالم فيزياء نظرية</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“كتاب ممتع يشرح أفكار الكون والفيزياء الحديثة بأسلوب مبسط لكل القراء.”</p>
+          <cite>— عالم فيزياء</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يجعل القراء يفهمون النظرية العلمية الكبيرة بطريقة سلسة وشيقة.”</p>
+          <cite>— ناقد علمي</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/theory4.jpg" alt="الثقوب السوداء والزمان">
+        <img src="img/theory5.jpg" alt="الكون والمجرات">
+        <img src="img/theory6.jpg" alt="الفيزياء النظرية">
+        <img src="img/theory7.jpg" alt="الفضاء والزمان">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "نظرية كل شيء" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب مبسط ويقدم أفكاراً عظيمة عن الكون والفيزياء الحديثة."</p>
+          <div class="review-meta">مريم · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"ستيفن هوكينغ يجعل المفاهيم المعقدة مفهومة وممتعة." </p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — قصة الحضارة</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/civ1.jpg" alt="غلاف قصة الحضارة"></div>
+    <div class="slide fade"><img src="img/civ2.jpg" alt="موسوعة الحضارات"></div>
+    <div class="slide fade"><img src="img/civ3.jpg" alt="طبعة الكتاب"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب قصة الحضارة</h3>
+      <p class="lead">
+        <strong>قصة الحضارة</strong> موسوعة شهيرة من تأليف الفيلسوف والمؤرخ الأمريكي <em>ول ديورانت</em> بمشاركة زوجته <em>أريل ديورانت</em>.  
+        يتكون من 11 جزءًا رئيسيًا (صدرت ما بين 1935–1975) ويغطي تاريخ الحضارة منذ بداياتها حتى عصر نابليون.  
+        الكتاب يعد من أضخم الأعمال الفكرية في القرن العشرين، ويجمع بين السرد التاريخي والتحليل الفلسفي والثقافي.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/durant.jpg" alt="ول ديورانت">
+        </div>
+        <div class="author-bio">
+          <h3>عن ول ديورانت</h3>
+          <p>
+            <strong>ول ديورانت</strong> (1885–1981) مؤرخ وفيلسوف أمريكي، حصل على جائزة بوليتزر عام 1968.  
+            اشتهر بعمله الضخم <em>قصة الحضارة</em>، الذي شاركته فيه زوجته أريل ديورانت.  
+            امتاز بأسلوبه السلس في عرض التاريخ وربطه بالفلسفة والفنون.
+          </p>
+          <p class="meta">1885 – 1981 · الولايات المتحدة · مؤرخ وفيلسوف</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“قصة الحضارة عمل موسوعي شامل يتناول التاريخ الإنساني بجوانبه الثقافية والسياسية والفكرية.”</p>
+          <cite>— ناقد أدبي</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“من أعمق ما كتب في فهم تطور الحضارات وتأثيرها المتبادل.”</p>
+          <cite>— مؤرخ</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/civ4.jpg" alt="موسوعة أجزاء">
+        <img src="img/civ5.jpg" alt="طبعة قديمة">
+        <img src="img/civ6.jpg" alt="مكتبة">
+        <img src="img/civ7.jpg" alt="غلاف حديث">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "قصة الحضارة" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"موسوعة مذهلة تجمع بين المتعة والفائدة."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"قراءة لا غنى عنها لفهم التاريخ والفكر الإنساني."</p>
+          <div class="review-meta">سامي · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

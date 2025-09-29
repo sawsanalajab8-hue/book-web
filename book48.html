@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — طريق الحرير</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/silk1.jpg" alt="غلاف طريق الحرير"></div>
+    <div class="slide fade"><img src="img/silk2.jpg" alt="خريطة طريق الحرير"></div>
+    <div class="slide fade"><img src="img/silk3.jpg" alt="الطبعة العربية"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب طريق الحرير</h3>
+      <p class="lead">
+        كتاب **طريق الحرير** للكاتب *بيتر فرانكوبان* يقدم تاريخًا شاملًا لطريق الحرير،  
+        الذي ربط الشرق بالغرب منذ العصور القديمة حتى العصر الحديث، موضحًا تأثيره الاقتصادي والسياسي والثقافي على الحضارات المختلفة،  
+        مع إبراز دور الصين، الهند، الشرق الأوسط وأوروبا في هذا الطريق التاريخي.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/peter-francopan.jpg" alt="بيتر فرانكوبان">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            **بيتر فرانكوبان** (1977 –) مؤرخ بريطاني متخصص في التاريخ العالمي والعلاقات الدولية،  
+            له عدة كتب حول طرق التجارة والحضارات، ويتميز بأسلوبه الجذاب الذي يجمع بين التحليل التاريخي والسرد القصصي.
+          </p>
+          <p class="meta">1977 – المملكة المتحدة · مؤرخ وباحث</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“مرجع أساسي لفهم التأثير التاريخي لطريق الحرير على العالم القديم والمعاصر.”</p>
+          <cite>— مؤرخ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يكشف عن الروابط بين الثقافات المختلفة وتأثير التجارة على الحضارات.”</p>
+          <cite>— ناقد تاريخي</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/silk4.jpg" alt="خريطة تاريخية للطريق">
+        <img src="img/silk5.jpg" alt="التجارة على الطريق">
+        <img src="img/silk6.jpg" alt="المدن التاريخية">
+        <img src="img/silk7.jpg" alt="الحضارات المتصلة">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "طريق الحرير" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"سرد غني بالتفاصيل التاريخية ويكشف الروابط بين الشرق والغرب."</p>
+          <div class="review-meta">ماريا · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"كتاب مهم لفهم التجارة والحضارات عبر التاريخ." </p>
+          <div class="review-meta">جون · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

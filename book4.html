@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — اللص والكلاب</title>
+
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS الخاص بالصفحة -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- ======================
+       NAVBAR
+  ====================== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="Facebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="Instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- ======================
+       SLIDER
+  ====================== -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/dog1.jpg" alt="غلاف 1"></div>
+    <div class="slide fade"><img src="img/dog2.jpg" alt="غلاف 2"></div>
+    <div class="slide fade"><img src="img/dog3.jpg" alt="غلاف 3"></div>
+  </section>
+
+  <!-- ======================
+       MAIN CONTENT
+  ====================== -->
+  <main class="container">
+
+    <!-- نبذة عن الرواية -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن رواية اللص والكلاب</h3>
+      <p class="lead">
+        "اللص والكلاب" (1961) رواية لنجيب محفوظ، تُعد من أبرز رواياته الواقعية النقدية. تحكي عن "سعيد مهران" الذي يخرج من السجن ليجد نفسه مطارداً بالخيانات والخذلان، فيقرر الانتقام وسط صراع بين قيم المجتمع والعدالة المفقودة.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/dog-author.jpg" alt="نجيب محفوظ">
+        </div>
+        <div class="author-bio">
+          <h3>عن نجيب محفوظ</h3>
+          <p>نجيب محفوظ (1911–2006) هو الأديب المصري الحائز على جائزة نوبل في الأدب عام 1988. تناول في رواياته المجتمع المصري بعمق إنساني وفلسفي، ومن أبرز أعماله "الثلاثية"، "اللص والكلاب"، و"أولاد حارتنا".</p>
+          <p class="meta">جائزة نوبل: 1988 · الجنسيّة: مصري</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات مميزة</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“إن الخيانة في حد ذاتها ميتة حقيرة.”</p>
+          <cite>— اللص والكلاب</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“الحياة لا تُعطى مرتين.”</p>
+          <cite>— نجيب محفوظ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“الخذلان أشد من الطعنة.”</p>
+          <cite>— اللص والكلاب</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/dog4.jpg" alt="صورة السجن">
+        <img src="img/dog5.jpg" alt="صورة القاهرة">
+        <img src="img/dog6.jpg" alt="غلاف قديم">
+        <img src="img/dog7.jpg" alt="نجيب محفوظ">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة مجانية (إن كانت متاحة) أو شراء نسخة مطبوعة عبر الروابط التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"رواية قوية تكشف صراع الإنسان مع الظلم والخيانة."</p>
+          <div class="review-meta">منى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"لغة محفوظ ساحرة، وتفاصيل الرواية تشد القارئ للنهاية."</p>
+          <div class="review-meta">علي · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================
+       FOOTER
+  ====================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

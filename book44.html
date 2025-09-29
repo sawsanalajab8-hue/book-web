@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — سير صلاح الدين</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/saladin1.jpg" alt="غلاف سير صلاح الدين"></div>
+    <div class="slide fade"><img src="img/saladin2.jpg" alt="معارك صلاح الدين"></div>
+    <div class="slide fade"><img src="img/saladin3.jpg" alt="طبعة الكتاب"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب سير صلاح الدين</h3>
+      <p class="lead">
+        كتاب <strong>سير صلاح الدين</strong> للكاتب <em>بهاء الدين بن شداد</em> يُعد من أهم المصادر التاريخية الموثقة لحياة القائد الإسلامي العظيم <em>صلاح الدين الأيوبي</em>.  
+        يروي الكتاب تفاصيل نشأته، معاركه الشهيرة مثل معركة حطين، فتح بيت المقدس، وإدارته للحكم في الدولة الأيوبية، مع التركيز على صفاته القيادية وأخلاقه الإسلامية.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/bahaeddin.jpg" alt="بهاء الدين بن شداد">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>بهاء الدين بن شداد</strong> (1145–1230) كاتب ومؤرخ عربي، أحد أهم أعمدة التاريخ الإسلامي،  
+            صاحب كتاب "سير صلاح الدين" الذي يوثق حياة القائد الإسلامي ويقدم سردًا دقيقًا للحقائق التاريخية والمعارك والأحداث السياسية في عصر الدولة الأيوبية.
+          </p>
+          <p class="meta">1145 – 1230 · العالم الإسلامي · مؤرخ وكاتب</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“أوثق مصدر لحياة وأحداث صلاح الدين الأيوبي من منظور قريب للحقائق التاريخية.”</p>
+          <cite>— مؤرخ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يعطي رؤية دقيقة عن أخلاق القيادة والسياسة في الدولة الأيوبية.”</p>
+          <cite>— ناقد أدبي</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/saladin4.jpg" alt="معركة حطين">
+        <img src="img/saladin5.jpg" alt="فتح بيت المقدس">
+        <img src="img/saladin6.jpg" alt="تمثال صلاح الدين">
+        <img src="img/saladin7.jpg" alt="مخطوطات قديمة">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "سير صلاح الدين" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"سرد دقيق وموثق لحياة أحد أعظم القادة في التاريخ الإسلامي."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"كتاب أساسي لكل مهتم بتاريخ الدولة الأيوبية وصلاح الدين." </p>
+          <div class="review-meta">علي · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

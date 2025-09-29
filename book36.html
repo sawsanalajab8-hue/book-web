@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — فلسفتنا</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS خارجي -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/falsafatona1.jpg" alt="غلاف فلسفتنا 1"></div>
+    <div class="slide fade"><img src="img/falsafatona2.jpg" alt="غلاف فلسفتنا 2"></div>
+    <div class="slide fade"><img src="img/falsafatona3.jpg" alt="غلاف فلسفتنا 3"></div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <!-- عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب فلسفتنا</h3>
+      <p class="lead">
+        <strong>فلسفتنا</strong> من أبرز مؤلفات المرجع والفيلسوف الإسلامي <strong>محمد باقر الصدر</strong>، صدر سنة 1959،  
+        ويُعد من الكتب الفكرية الفلسفية المهمة في العالم الإسلامي.  
+        يعرض الصدر فيه نقداً للفلسفات المادية (الماركسية) والرأسمالية،  
+        ويقدم الرؤية الإسلامية كبديل ينسجم مع العقل والواقع الإنساني.
+      </p>
+    </section>
+
+    <!-- عن الكاتب -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/sadr.jpg" alt="محمد باقر الصدر">
+        </div>
+        <div class="author-bio">
+          <h3>عن محمد باقر الصدر</h3>
+          <p>
+            محمد باقر الصدر (1935–1980) مفكر إسلامي عراقي، مرجع ديني وفيلسوف بارز.  
+            كتب في الفقه، الفلسفة، الاقتصاد والسياسة، ومن أبرز مؤلفاته: "فلسفتنا"، "اقتصادنا"، و"الأسس المنطقية للاستقراء".  
+            يُعد من المجددين في الفكر الإسلامي المعاصر.
+          </p>
+          <p class="meta">1935–1980 · العراق · مفكر إسلامي وفيلسوف</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>اقتباسات من الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“إن الفلسفة الإسلامية جاءت لتقدم البديل الأعمق والأشمل للفكر البشري.”</p>
+          <cite>— محمد باقر الصدر</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“إن الإنسان لا يستطيع أن يعيش بلا فلسفة، لأنها تحدد رؤيته للعالم والحياة.”</p>
+          <cite>— محمد باقر الصدر</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/falsafatona4.jpg" alt="صورة 1">
+        <img src="img/falsafatona5.jpg" alt="صورة 2">
+        <img src="img/falsafatona6.jpg" alt="صورة 3">
+        <img src="img/falsafatona7.jpg" alt="صورة 4">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من كتاب "فلسفتنا" أو شراء النسخة المطبوعة:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"كتاب عميق يعرض بوضوح الفلسفات الغربية ويطرح البديل الإسلامي بأسلوب منطقي."</p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"من أهم الكتب الفكرية في القرن العشرين، يستحق القراءة أكثر من مرة."</p>
+          <div class="review-meta">زينب · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

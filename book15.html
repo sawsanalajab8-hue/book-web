@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — ديوان نزار قباني</title>
+
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- CSS الصفحة -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- ======================
+       NAVBAR
+  ====================== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب أو ديوان...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" class="fasebook" alt="Facebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" class="instagram" alt="Instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- ======================
+       SLIDER
+  ====================== -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/nizar1.jpg" alt="غلاف 1"></div>
+    <div class="slide fade"><img src="img/nizar2.jpg" alt="غلاف 2"></div>
+    <div class="slide fade"><img src="img/nizar3.jpg" alt="غلاف 3"></div>
+  </section>
+
+  <!-- ======================
+       MAIN CONTENT
+  ====================== -->
+  <main class="container">
+
+    <!-- نبذة عن الديوان -->
+    <section class="about-novel animate__animated animate__fadeInUp">
+      <h3>عن ديوان نزار قباني</h3>
+      <p class="lead">
+        ديوان نزار قباني يجمع أبرز أشعار الشاعر السوري الكبير <strong>نزار قباني (1923–1998)</strong>، المعروف بعاطفته العميقة وأسلوبه الرومانسي والوطني.  
+        يضم الديوان أشعار الحب، الغزل، السياسة، والقضايا الاجتماعية، ليعكس تجربة شاعر فريد من نوعه.
+      </p>
+    </section>
+
+    <!-- عن الشاعر -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/nizar.jpg" alt="نزار قباني">
+        </div>
+        <div class="author-bio">
+          <h3>عن نزار قباني</h3>
+          <p>نزار قباني (1923–1998) شاعر سوري شهير، امتاز بأسلوبه الرومانسي والوطني.  
+          ترك إرثاً شعرياً ضخماً أثر في الأدب العربي الحديث وألهم الأجيال بأشعاره العاطفية والسياسية.</p>
+          <p class="meta">الولادة: 1923 · الوفاة: 1998 · الجنسية: سوري</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- اقتباسات -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أشهر أبياته</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“أحبك جداً، ولست أريد شيئاً سواك.”</p>
+          <cite>— نزار قباني</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“الحب يبدأ بابتسامة، وينتهي بدمعة.”</p>
+          <cite>— نزار قباني</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-2s">
+          <p>“أكتب لأني أحب، وأحب لأني أكتب.”</p>
+          <cite>— نزار قباني</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/nizar4.jpg" alt="مخطوط شعري">
+        <img src="img/nizar5.jpg" alt="كتاب قديم">
+        <img src="img/nizar6.jpg" alt="صور شاعرية">
+        <img src="img/nizar7.jpg" alt="لوحات فنية للشعر">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء</h3>
+      <p>يمكنك تحميل نسخة إلكترونية لديوان نزار قباني أو شراء نسخة مطبوعة من المكتبات التالية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- مراجعات -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"ديوان مليء بالرومانسية والعاطفة الصادقة."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"نزار قباني شاعر يجمع الحب والسياسة والفكر بأسلوب رائع."</p>
+          <div class="review-meta">أحمد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================
+       FOOTER
+  ====================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

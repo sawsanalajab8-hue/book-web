@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — قوة الآن</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/power-now1.jpg" alt="غلاف قوة الآن"></div>
+    <div class="slide fade"><img src="img/power-now2.jpg" alt="الكتاب مترجم"></div>
+    <div class="slide fade"><img src="img/power-now3.jpg" alt="إيكهارت تول"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب قوة الآن</h3>
+      <p class="lead">
+        كتاب <strong>قوة الآن</strong> للكاتب <em>إيكهارت تول</em> هو من أبرز كتب الوعي الروحي والتنمية الذاتية.  
+        يدعونا للعيش في الحاضر، التحرر من سجن الماضي والقلق على المستقبل، واكتشاف السعادة من خلال التركيز على "الآن".  
+        يعد هذا الكتاب مرجعاً في مجال الوعي الذاتي، وقد تُرجم إلى عشرات اللغات وأثر في ملايين القراء حول العالم.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/eckhart-tolle.jpg" alt="إيكهارت تول">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>إيكهارت تول</strong> (مواليد 1948) كاتب روحي ألماني-كندي، يُعتبر من أبرز المعلمين الروحيين في عصرنا.  
+            اشتهر بكتابيه "قوة الآن" و"أرض جديدة"، حيث يركز على الوعي الذاتي، الحضور، واليقظة الذهنية.  
+            يعد من أكثر المؤلفين تأثيراً في مجال التنمية الروحية والوعي العالمي.
+          </p>
+          <p class="meta">1948 · ألمانيا / كندا · كاتب ومعلم روحي</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“كتاب يغير طريقة إدراكك للحياة ويعلمك أن السعادة تكمن في اللحظة الراهنة.”</p>
+          <cite>— قارئ</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“مرشد عملي للسلام الداخلي والوعي الحقيقي.”</p>
+          <cite>— مجلة عالمية</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/power-now4.jpg" alt="عيش الحاضر">
+        <img src="img/power-now5.jpg" alt="التأمل">
+        <img src="img/power-now6.png" alt="وعي الآن">
+        <img src="img/power-now7.jpg" alt="التحرر الداخلي">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "قوة الآن" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"قراءة هذا الكتاب جعلتني أعيش اللحظة وأشعر بسلام لم أجربه من قبل."</p>
+          <div class="review-meta">ليلى · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"قوة الآن غيرت حياتي وساعدتني على التخلص من القلق المستمر." </p>
+          <div class="review-meta">خالد · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

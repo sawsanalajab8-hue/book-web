@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 كتابك بين إيديك - تسجيل الدخول</title>
+
+  <!-- خط جميل (اختياري) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+  <!-- هيدر الموقع -->
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="img/logo.jpg" alt="شعار الموقع" class="logo">
+      <div class="site-title">
+        <h1>📚 كتابك بين إيديك</h1>
+        <p>منصتك التعليمية المفضلة</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- صندوق تسجيل الدخول -->
+  <main class="main-content">
+    <div class="login-container" role="region" aria-labelledby="loginTitle">
+      <h2 id="loginTitle" class="login-title">تسجيل الدخول إلى حسابك</h2>
+
+      <!-- عند الإرسال ينتقل إلى index.html -->
+      <form class="login-form" action="index.html" method="get" novalidate>
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني / اسم المستخدم</label>
+          <input type="text" id="email" name="email" placeholder="أدخل بريدك الإلكتروني أو اسم المستخدم" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" name="password" placeholder="أدخل كلمة المرور" required>
+        </div>
+
+        <div class="form-options">
+          <label class="remember">
+            <input type="checkbox" name="remember"> تذكرني
+          </label>
+          <a class="forgot" href="#">نسيت كلمة المرور؟</a>
+        </div>
+
+        <button type="submit" class="login-btn">تسجيل الدخول</button>
+
+        <div class="social-login">
+          <p class="or-text">أو سجّل الدخول بواسطة</p>
+          <div class="social-buttons">
+            <button type="button" class="google-btn" aria-label="تسجيل الدخول عبر Google">Google</button>
+            <button type="button" class="facebook-btn" aria-label="تسجيل الدخول عبر Facebook">Facebook</button>
+          </div>
+        </div>
+
+        <div class="signup-link">
+          <p>ليس لديك حساب؟ <a href="#">سجّل الآن</a></p>
+        </div>
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

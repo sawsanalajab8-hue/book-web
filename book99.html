@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كتابك بين يديك — فن الرواية</title>
+
+  <!-- خط كايرو -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- مكتبة الأنيميشن -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- ملف CSS -->
+  <link rel="stylesheet" href="css/novel.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.jpg" alt="شعار الموقع">
+      <span>كتابك بين يديك</span>
+      <button class="btn login" onclick="window.location.href='index.html'">العودة للرئيسية</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="ابحث عن كتاب...">
+      <button type="submit" class="search-btn">🔍</button>
+    </div>
+
+    <div class="auth-buttons">
+      <a href="fasbook.html" target="_blank"><img src="img/facebook.png" alt="فيسبوك" class="fasebook"></a>
+      <a href="instagram.html" target="_blank"><img src="img/instagram.png" alt="انستجرام" class="instagram"></a>
+      <button class="btn login" onclick="window.location.href='signup.html'">تسجيل دخول</button>
+      <button class="btn signup" onclick="window.location.href='login.html'">اشتراك</button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <div class="slide fade"><img src="img/art-of-novel1.jpg" alt="غلاف فن الرواية"></div>
+    <div class="slide fade"><img src="img/art-of-novel2.jpg" alt="صفحات الكتاب"></div>
+    <div class="slide fade"><img src="img/art-of-novel3.jpg" alt="مبادئ الرواية"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- نبذة عن الكتاب -->
+    <section class="about-book animate__animated animate__fadeInUp">
+      <h3>عن كتاب فن الرواية</h3>
+      <p class="lead">
+        كتاب <strong>فن الرواية</strong> للمؤلف <em>ميلان كونديرا</em> يقدم تحليلاً معمّقاً لفن الرواية وتاريخها وأهميتها في الأدب العالمي.  
+        يناقش الكاتب تطور الرواية عبر العصور، أساليب السرد، الشخصيات، والموضوعات الأدبية بأسلوب فلسفي وجمالي متميز،  
+        مما يجعل الكتاب مرجعاً مهماً للكتّاب والمهتمين بالأدب.
+      </p>
+    </section>
+
+    <!-- عن المؤلف -->
+    <section class="about-author animate__animated animate__fadeInUp">
+      <div class="author-grid">
+        <div class="author-photo">
+          <img src="img/milan-kundera.jpg" alt="ميلان كونديرا">
+        </div>
+        <div class="author-bio">
+          <h3>عن المؤلف</h3>
+          <p>
+            <strong>ميلان كونديرا</strong> (1929–2023) كاتب وفيلسوف تشيكي-فرنسي،  
+            اشتهر برواياته التي تجمع بين الفلسفة والأدب، مثل <em>التحمل الخفيف للوجود</em> و<em>فن الرواية</em>.  
+            ساهم كونديرا في تطوير الأدب الحديث بأسلوبه العميق والمبتكر الذي يمزج بين الفكر النقدي والسرد الروائي.
+          </p>
+          <p class="meta">1929–2023 · التشيك / فرنسا · كاتب وفيلسوف</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أهمية الكتاب -->
+    <section class="quotes animate__animated animate__fadeIn">
+      <h3>أهمية الكتاب</h3>
+      <div class="quote-grid">
+        <blockquote class="quote-card animate__animated animate__zoomIn">
+          <p>“مرجع أساسي لفهم فن الرواية وتطورها عبر التاريخ الأدبي.”</p>
+          <cite>— نقاد أدب</cite>
+        </blockquote>
+
+        <blockquote class="quote-card animate__animated animate__zoomIn animate__delay-1s">
+          <p>“يساعد القراء والكتّاب على إدراك الأساليب المختلفة للسرد وأهمية الشخصيات والأحداث.”</p>
+          <cite>— طلاب الأدب والمهتمون بالفنون الأدبية</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery animate__animated animate__fadeInUp">
+      <h3>معرض الصور</h3>
+      <div class="gallery-grid">
+        <img src="img/art-of-novel4.jpg" alt="صفحات من الكتاب">
+        <img src="img/art-of-novel5.jpg" alt="أفكار الرواية">
+        <img src="img/art-of-novel6.jpg" alt="أساليب السرد">
+        <img src="img/art-of-novel7.jpg" alt="تحليل الروايات">
+      </div>
+    </section>
+
+    <!-- تحميل / شراء -->
+    <section class="purchase animate__animated animate__fadeInUp">
+      <h3>تحميل أو شراء الكتاب</h3>
+      <p>يمكنك تحميل نسخة إلكترونية من "فن الرواية" أو شراء النسخة الورقية:</p>
+      <div class="buy-actions">
+        <a class="btn btn-outline" href="#" target="_blank">تحميل PDF</a>
+        <a class="btn btn-primary" href="#" target="_blank">شراء من متجر</a>
+      </div>
+    </section>
+
+    <!-- آراء القراء -->
+    <section class="reviews animate__animated animate__fadeInUp">
+      <h3>آراء القرّاء</h3>
+      <div class="review-list">
+        <article class="review">
+          <p class="review-text">"تحليل عميق وجميل لفن الرواية والأساليب الأدبية." </p>
+          <div class="review-meta">سلمان · ⭐⭐⭐⭐⭐</div>
+        </article>
+
+        <article class="review">
+          <p class="review-text">"كتاب رائع لأي شخص يريد فهم الأدب وتاريخ الرواية." </p>
+          <div class="review-meta">هالة · ⭐⭐⭐⭐✰</div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h4>كتابك بين يديك</h4>
+        <p>حقوق النشر © 2025 — جميع الحقوق محفوظة.</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#">عن الموقع</a>
+        <a href="#">اتصل بنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
